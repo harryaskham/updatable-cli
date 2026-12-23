@@ -23,7 +23,7 @@ schemars = { version = "1", features = ["derive"] }
 # The upstream package was renamed to mcp-cli-core; the Rust library remains
 # `mcp_cli`, so consumers and source imports do not change. Pin the reviewed
 # package generation instead of following main across package-name changes.
-mcp-cli = { package = "mcp-cli-core", git = "https://github.com/harryaskham/mcp-cli", rev = "81e55235df7d7335d4dc7bd1095131246d157a2a" }
+mcp-cli = { package = "mcp-cli-core", git = "https://github.com/harryaskham/mcp-cli", rev = "453c6468fa00c84423bf1697a4d4a67cda7a6256" }
 ureq = { version = "2.10", default-features = false, features = ["tls", "json"] }
 flate2 = "1"
 tar = "0.4"
